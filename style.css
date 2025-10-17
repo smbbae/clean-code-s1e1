@@ -34,7 +34,7 @@ font-family: Lato, sans-serif;
 width: 56%;
 display: inline-block;
 text-transform: capitalize;
-flex-grow: 1
+flex-grow: 1;
 }
 
 .task-row-wrapper {
@@ -131,7 +131,7 @@ width: 226px;
 }
 
 li > input[type="text"] {
-width: 226px
+width: 226px;
 }
 
 button.delete img {
@@ -155,14 +155,14 @@ text-transform: capitalize;
 ul
 li
 input[type=text] {
-display:none
+display:none;
 }
 
 ul
 li.edit-mode
 input[type=text] {
 display:inline-block;
-width:224px
+width:224px;
 }
 
 ul
