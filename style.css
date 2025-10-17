@@ -34,6 +34,7 @@ display: block;
 .task {
 width: 56%;
 display: inline-block;
+text-transform: capitalize;
 flex-grow: 1
 }
 
@@ -149,6 +150,7 @@ ul
 #completed-tasks
 label {
 text-decoration: line-through color #888;
+text-transform: capitalize;
 }
 
 ul
@@ -168,4 +170,8 @@ ul
 li.editMode
 label {
 display:none;
+}
+
+.edit {
+text-transform: capitalize;
 }
